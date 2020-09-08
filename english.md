@@ -11,6 +11,10 @@ mickey mouse clubhouse full episodes
 
 ***
 
+### DisneyJunior
+
+[https://www.youtube.com/watch?v=JUd9QBuNOIE&list=PL2m1vjiMH_hNEEv_Kr3YN30D-CktoOCU0&ab_channel=DisneyJunior](https://www.youtube.com/watch?v=JUd9QBuNOIE&list=PL2m1vjiMH_hNEEv_Kr3YN30D-CktoOCU0&ab_channel=DisneyJunior)
+
 ### How to draw 艺术美术系列
 [https://www.youtube.com/user/ArtforKidsHub](https://www.youtube.com/user/ArtforKidsHub)
 
