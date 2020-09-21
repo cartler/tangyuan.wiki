@@ -1,5 +1,8 @@
 手绘
 
+### 新手系列
+[新手速写教程#1: 线条练习 Sketch tips](https://www.youtube.com/watch?v=wMEgnapJKUc&ab_channel=HXZ)  
+
 ### How to draw 艺术美术系列
 
 給初學者的27個簡易繪圖技巧2
